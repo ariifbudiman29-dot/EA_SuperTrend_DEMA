@@ -11,7 +11,7 @@
 #include <Trade\Trade.mqh>
 
 //--- Input Parameters
-input group "=== TRADING SETTINGS ==="
+input group "=== TRADING SETTINGS ===";
 input double   BaseLotSize      = 0.01;    // Base Lot Size
 input int      BaseTakeProfit   = 10;      // Base TP untuk forex
 input int      BaseStopLoss     = 25;      // Base SL untuk forex
@@ -19,28 +19,28 @@ input int      MagicNumber      = 202409;  // Magic Number
 input bool     EnableBuy        = true;    // Enable BUY
 input bool     EnableSell       = true;    // Enable SELL
 
-input group "=== SUPERTREND SETTINGS ==="
+input group "=== SUPERTREND SETTINGS ===";
 input int      ST_Period        = 10;      // SuperTrend Period
 input double   ST_Multiplier    = 1.0;     // SuperTrend Multiplier
 
-input group "=== DOUBLE EMA SETTINGS ==="
+input group "=== DOUBLE EMA SETTINGS ===";
 input int      EMA_Period       = 9;       // EMA Period
 input int      EMA_Fast         = 5;       // Fast EMA
 input int      EMA_Slow         = 20;      // Slow EMA untuk confirmation
 
-input group "=== SIGNAL MODE ==="
+input group "=== SIGNAL MODE ===";
 input bool     StrictMode       = false;   // FALSE = Lebih agresif, TRUE = Hanya crossover
 input int      MaxSpreadMultiplier = 10;   // Max Spread multiplier
 input bool     OnlyNewBar       = false;   // FALSE = bisa signal di tick yang sama
 input bool     DebugMode        = true;    // Debug mode
 
-input group "=== RE-ENTRY SETTINGS ==="
+input group "=== RE-ENTRY SETTINGS ===";
 input bool     EnableReEntry    = true;    // Auto Re-Entry
 input int      ReEntryDelaySec  = 2;       // Delay before re-entry (lebih cepat)
 input int      MaxReEntryCount  = 5;       // Max consecutive re-entries (lebih banyak)
 input bool     RequireTrendConfirm = false; // FALSE = lebih agresif, tidak perlu confirm
 
-input group "=== AUTO DETECTION ==="
+input group "=== AUTO DETECTION ===";
 input bool     AutoDetectMarket = true;    // Auto detect market type
 input bool     ShowPairInfo     = true;    // Show pair info
 input bool     DynamicSpread    = true;    // Dynamic spread adjustment
